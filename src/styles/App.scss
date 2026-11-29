@@ -1,0 +1,67 @@
+.app {
+  background-color: rgb(0, 81, 0);
+
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 5rem;
+
+  font-size: 20px;
+  font-family: monospace;
+  font-weight: bold;
+
+  a:link,
+  :visited {
+    text-decoration: none;
+    color: black;
+  }
+
+  .card {
+    background-color: green;
+
+    max-width: 580px;
+    width: 100%;
+    height: fit-content;
+    padding: 5%;
+    border-radius: 35px;
+
+    .profile {
+      display: flex;
+      justify-content: center;
+
+      img {
+        height: 96px;
+        width: 96px;
+        border-radius: 100%;
+        object-fit: cover;
+      }
+    }
+
+    .links {
+      margin-top: 5em;
+      width: 100%;
+      height: 100%;
+
+      ul {
+        display: flex;
+        flex-direction: column;
+        min-width: 100%;
+        height: 100%;
+        list-style: none;
+        gap: 1em;
+
+        li {
+          display: flex;
+          justify-content: space-around;
+          border: 2px solid;
+          border-radius: 50px;
+          padding: 1rem;
+
+          background-color: aquamarine;
+        }
+      }
+    }
+  }
+}
